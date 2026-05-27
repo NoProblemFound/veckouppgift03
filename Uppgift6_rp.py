@@ -53,7 +53,7 @@ while val != 0:
             try:
                 user_input = int(input("Ange index i listan: "))
                 if (user_input >= 0 and user_input < len(to_do)):
-                    element = to_do.pop(user_input)  # Ta bort element från ToDo
+                    element = to_do.pop(user_input)  # Ta bort element från listan to_do
                     done.append(element) #och lägger till elementet i en annan lista
                     print(done)
                 else:
